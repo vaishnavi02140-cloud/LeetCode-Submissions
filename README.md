@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0136-single-number) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Bit Manipulation
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0125-valid-palindrome) |
 ## String
 |  |
@@ -34,4 +36,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0258-add-digits) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0042-trapping-rain-water) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
