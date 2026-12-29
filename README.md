@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0217-contains-duplicate) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
+| [1572-matrix-diagonal-sum](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1572-matrix-diagonal-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -67,4 +68,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0053-maximum-subarray) |
+## Matrix
+|  |
+| ------- |
+| [1572-matrix-diagonal-sum](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
