@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0217-contains-duplicate) |
+| [0240-search-a-2d-matrix-ii](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0240-search-a-2d-matrix-ii) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1572-matrix-diagonal-sum](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1572-matrix-diagonal-sum) |
 ## Bit Manipulation
@@ -64,12 +65,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0240-search-a-2d-matrix-ii](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0053-maximum-subarray) |
+| [0240-search-a-2d-matrix-ii](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0240-search-a-2d-matrix-ii) |
 ## Matrix
 |  |
 | ------- |
+| [0240-search-a-2d-matrix-ii](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0240-search-a-2d-matrix-ii) |
 | [1572-matrix-diagonal-sum](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/1572-matrix-diagonal-sum) |
 <!---LeetCode Topics End-->
