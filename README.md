@@ -24,10 +24,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0125-valid-palindrome) |
+| [0443-string-compression](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0443-string-compression) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0125-valid-palindrome) |
+| [0443-string-compression](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0520-detect-capital) |
 | [2129-capitalize-the-title](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/2129-capitalize-the-title) |
 ## Sorting
