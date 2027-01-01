@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0125-valid-palindrome) |
 | [0520-detect-capital](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/0520-detect-capital) |
+| [2129-capitalize-the-title](https://github.com/vaishnavi02140-cloud/LeetCode-Submissions/tree/master/2129-capitalize-the-title) |
 ## Sorting
 |  |
 | ------- |
